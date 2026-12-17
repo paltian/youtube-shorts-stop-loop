@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "YouTube Shorts – Loop stoppen",
+  "name": "YouTube Shorts Unloop (Loop stoppen)",
   "version": "1.1.1",
   "description": "Stoppt YouTube Shorts am Ende, statt sie automatisch erneut abzuspielen.",
   "icons": {
@@ -26,7 +26,7 @@
   ],
   "browser_specific_settings": {
     "gecko": {
-      "id": "youtube-shorts-stop-loop@example.local",
+      "id": "youtube-shorts-unloop@paltian.github.io",
       "strict_min_version": "140.0",
       "data_collection_permissions": {
         "required": [

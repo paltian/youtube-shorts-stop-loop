@@ -1,4 +1,4 @@
-# YouTube Shorts – Loop stoppen
+# YouTube Shorts Unloop
 
 Eine kleine Firefox-Erweiterung, die YouTube Shorts am Ende anhält, statt sie automatisch zu wiederholen. Einfach installieren und vergessen – kein Toolbar-Button, keine Einstellungen, keine Berechtigungen außer Zugriff auf YouTube.
 
