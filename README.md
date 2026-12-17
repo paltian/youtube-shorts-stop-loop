@@ -1,5 +1,7 @@
 # YouTube Shorts Unloop
 
+<img src="icons/icon-128.png" alt="Icon" width="96" height="96">
+
 Eine kleine Firefox-Erweiterung, die YouTube Shorts am Ende anhält, statt sie automatisch zu wiederholen. Einfach installieren und vergessen – kein Toolbar-Button, keine Einstellungen, keine Berechtigungen außer Zugriff auf YouTube.
 
 ## Funktionen
@@ -14,7 +16,7 @@ Eine kleine Firefox-Erweiterung, die YouTube Shorts am Ende anhält, statt sie a
 
 ### Regulär über AMO
 
-Nach der Veröffentlichung über [addons.mozilla.org](https://addons.mozilla.org/) installierbar. Der Link wird hier ergänzt.
+Installation über [addons.mozilla.org](https://addons.mozilla.org/de/firefox/addon/youtube-shorts-unloop-stoppen/). Die erste Version wurde gerade eingereicht und erscheint dort nach der Prüfung durch Mozilla.
 
 ### Temporär (Entwicklung)
 
