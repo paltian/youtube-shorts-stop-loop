@@ -40,6 +40,7 @@ Projektstruktur:
 ```
 manifest.json   Firefox-Metadaten (Manifest V3)
 content.js      gesamte Logik (findet den Shorts-Player, stoppt am Ende)
+icons/          Add-on-Icons (16–256 px)
 LICENSE         MIT-Lizenz
 ```
 

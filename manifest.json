@@ -1,8 +1,16 @@
 {
   "manifest_version": 3,
   "name": "YouTube Shorts – Loop stoppen",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Stoppt YouTube Shorts am Ende, statt sie automatisch erneut abzuspielen.",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "64": "icons/icon-64.png",
+    "128": "icons/icon-128.png",
+    "256": "icons/icon-256.png"
+  },
   "homepage_url": "https://github.com/paltian/youtube-shorts-stop-loop",
   "content_scripts": [
     {
